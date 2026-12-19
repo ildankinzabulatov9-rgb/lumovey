@@ -8,7 +8,25 @@
   <meta property="og:title" content="Люмовей — магазин Playerok в Telegram">
   <meta property="og:description" content="Заказы, склад, отчёты и ИИ-продавец в одном боте.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://ildankinzabulatov9-rgb.github.io/lumovey/lumovey.jpg">
+  <meta property="og:site_name" content="Люмовей">
+  <meta property="og:url" content="https://lumovey.up.railway.app/">
+  <meta property="og:image" content="https://lumovey.up.railway.app/lumovey.jpg">
+  <meta name="application-name" content="Люмовей">
+  <meta name="apple-mobile-web-app-title" content="Люмовей">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://lumovey.up.railway.app/">
+  <script>
+    if (location.hostname.endsWith('.github.io')) {
+      const home = new URL(document.querySelector('link[rel="canonical"]').href);
+      const check = new Image();
+      check.onload = () => {
+        home.search = location.search;
+        home.hash = location.hash;
+        location.replace(home.href);
+      };
+      check.src = new URL('mark.svg', home).href;
+    }
+  </script>
   <title>Люмовей — магазин Playerok в Telegram</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="preload" href="manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
