@@ -1,0 +1,18 @@
+body {min-height:100vh;min-height:100dvh;background:radial-gradient(ellipse 500px 430px at 53% 0%,#40217799,transparent),var(--bg)}
+main {width:min(calc(100% - 28px),480px);margin:auto;padding:clamp(20px,5vh,44px) 0;color:var(--muted)}
+.brand {justify-content:center;margin-bottom:20px;gap:8px;font-size:23px}
+.brand,h1,strong {color:var(--white)}
+section {border:1px solid #d5c3ff30;background:linear-gradient(155deg,#241a43,#151126 64%);border-radius:26px;padding:clamp(18px,5vw,30px)}
+.identity {display:flex;align-items:center;gap:15px;margin-bottom:16px}
+.identity img {border-radius:50%;border:1px solid #9876dc70;width:clamp(52px,15vw,70px);height:auto}
+.eyebrow {font-size:12px}
+h1 {margin:3px 0 0;text-align:left;font-size:clamp(22px,6.45vw,32px)}
+#lead {font-size:16px;margin-bottom:20px}
+.button {width:100%;margin-top:11px;min-height:52px;white-space:normal;text-align:center;padding:11px 8px;font-size:16px}
+.outline {font-size:15px;color:var(--white)}
+.fine {font-size:12px;text-align:center;margin:10px auto 0;color:#b9adcF}
+ol {margin-top:22px;border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:1fr;gap:16px;width:100%;max-width:none;text-align:left}
+li {padding:0 0 0 33px;font-size:15px}
+li::before {position:absolute;left:0;top:0;line-height:24px;font-size:15px;margin:0;color:var(--violet)}
+li::after {display:none}
+.alternative {margin:18px auto 0;font-size:14px;text-align:center;text-wrap:pretty;max-width:380px}

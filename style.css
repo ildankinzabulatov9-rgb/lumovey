@@ -118,6 +118,9 @@ h3 {font-size:clamp(23px,2.1vw,30px);letter-spacing:-.03em}
 #show-detail {background:#7344dd48;width:100%;margin-top:8px;color:#e5dbff;min-height:48px}
 #show-detail:hover {background:#7041cd82}
 .connect,.faq {border-top:1px solid var(--line)}
+.connect-actions {display:grid;justify-items:center;gap:18px;margin:42px auto 0;text-align:center}
+.connect-actions p {color:var(--muted);max-width:510px;text-wrap:balance}
+#desktop {scroll-margin-top:30px}
 ol {padding:0;display:grid;gap:6%;grid-template-columns:repeat(3,1fr);list-style:none;counter-reset:step}
 li {counter-increment:step;position:relative}
 li::before {content:"0" counter(step);display:block;font-weight:800;font-size:19px;letter-spacing:-.02em;color:#d3baff;line-height:44px;margin-bottom:18px}

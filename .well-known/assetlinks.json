@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "package_name": "app.lumovey.companion",
+      "namespace": "android_app",
+      "sha256_cert_fingerprints": [
+        "23:2C:2C:1D:62:B5:32:F4:C6:14:DA:16:FE:C6:B4:62:03:91:21:84:CF:FB:07:57:22:4D:DC:84:67:99:4F:1D"
+      ]
+    }
+  }
+]

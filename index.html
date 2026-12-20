@@ -103,12 +103,16 @@
     </section>
     <section id="connect" class="wrap connect" aria-labelledby="connect-heading">
       <p class="eyebrow"><svg aria-hidden="true"><use href="#star"/></svg>Начало работы</p>
-      <h2 id="connect-heading">Как подключить Playerok</h2>
+      <h2 id="connect-heading">Ваш профиль Playerok на&nbsp;телефоне</h2>
       <ol>
-        <li><h3>Откройте бота</h3><p>Запустите <a href="https://t.me/LumoveyBot?start=center">@LumoveyBot</a> в&nbsp;Telegram. Команда <code>/demo</code> покажет магазин с&nbsp;примером продаж без привязки аккаунта.</p></li>
-        <li><h3>Войдите на сайте</h3><p>На ПК с&nbsp;запущенным помощником откройте <a href="https://t.me/LumoveyBot?start=playerok_email">вход по почте</a>. Скопируйте ссылку из бота в&nbsp;браузер. Если нужен код из&nbsp;письма, введите его только на&nbsp;сайте Playerok.</p></li>
-        <li><h3>Проверьте магазин</h3><p>Сверьте получателя и&nbsp;нажмите «Привязать мой аккаунт». В&nbsp;боте выберите «Проверить связь» и&nbsp;убедитесь, что видите свой ник.</p></li>
+        <li><h3>Откройте Люмовей</h3><p>В&nbsp;Telegram отправьте боту <code>/mobile</code> и&nbsp;нажмите «Войти на&nbsp;Playerok». Подойдёт Android или&nbsp;iPhone.</p></li>
+        <li><h3>Войдите по почте</h3><p>Введите почту и&nbsp;код из&nbsp;письма только на&nbsp;сайте playerok.com. Откройте «Профиль» и&nbsp;скопируйте ссылку на&nbsp;свою страницу.</p></li>
+        <li><h3>Подтвердите ник</h3><p>Пришлите боту ссылку и&nbsp;проверьте ник. Люмовей сохранит профиль и&nbsp;покажет кнопки перехода к&nbsp;продажам и&nbsp;чатам на&nbsp;сайте.</p></li>
       </ol>
+      <div class="connect-actions">
+        <a class="button primary" href="https://t.me/LumoveyBot?start=playerok_mobile"><svg aria-hidden="true"><use href="#plane"/></svg>Войти с телефона</a>
+        <p>Для синхронизации заказов и&nbsp;чатов в&nbsp;боте нужен <a class="inline-link" href="#desktop">помощник на&nbsp;ПК</a>.</p>
+      </div>
     </section>
     <section id="faq" class="wrap faq" aria-labelledby="faq-heading">
       <div>
@@ -116,9 +120,10 @@
         <h2 id="faq-heading">Частые вопросы</h2>
       </div>
       <div class="questions">
-        <details><summary>Можно пользоваться с телефона?</summary><p>Да, бот открывается в мобильном Telegram. Для привязки и синхронизации с Playerok нужен компьютер с запущенным помощником Люмовея.</p></details>
+        <details><summary>Можно пользоваться с телефона?</summary><p>Да, на Android и iPhone можно <a href="https://t.me/LumoveyBot?start=playerok_mobile">сохранить профиль</a> без компьютера и дополнительных приложений. Заказы и переписка открываются на сайте Playerok. Бот получает только ник. На Android есть и <a href="https://t.me/LumoveyBot?start=android_email">помощник</a>, который передаёт ник без копирования ссылки.</p></details>
+        <details id="desktop"><summary>Как подключить синхронизацию с ПК?</summary><p>Запустите помощник Люмовея на компьютере. Откройте <a href="https://t.me/LumoveyBot?start=playerok_email">вход по почте на ПК</a> и скопируйте ссылку из бота в браузер этого компьютера. Сверьте магазин и Telegram ID, нажмите «Привязать мой аккаунт». Войдите на сайте Playerok и нажмите «Проверить связь» в боте.</p></details>
         <details><summary>Что будет, если выключить компьютер?</summary><p>В Telegram останутся меню и сохранённые данные. Обновление заказов, работа с чатами через браузер и ответы локальных моделей возобновятся после запуска помощника и входа в магазин.</p></details>
-        <details><summary>Почему ссылка для входа не открывается?</summary><p>Ссылка действует 10 минут и ведёт на ваш компьютер. Проверьте, что помощник Люмовея установлен и запущен именно на нём. Запросите в боте новую ссылку и откройте её в браузере этого ПК.</p></details>
+        <details><summary>Почему ссылка для входа не открывается?</summary><p>Если ссылка ведёт на 127.0.0.1, она предназначена для компьютера с запущенным помощником. На телефоне отправьте <code>/mobile</code>. Личная ссылка на помощник Android действует 10 минут. Если время истекло, запросите новую в боте.</p></details>
         <details><summary>Будет ли ИИ сам писать покупателям?</summary><p>Только если вы включите автоответы. Начните с черновиков в <a href="https://t.me/LumoveyBot?start=ai">разделе ИИ</a> и выберите нужные чаты или товары. Команда <code>/aistop</code> выключит ИИ в текущем магазине.</p></details>
       </div>
     </section>

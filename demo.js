@@ -49,3 +49,11 @@ function select(key) {
 tabs.forEach(b=>b.addEventListener('click',()=>select(b.dataset.view)));
 el('show-detail').addEventListener('click',()=>expand(el('detail').hidden));
 select('orders');
+function revealDesktopHelp() {
+  if(location.hash==='#desktop')document.getElementById('desktop').open=true;
+}
+window.addEventListener('hashchange',revealDesktopHelp);
+document.querySelector('a[href="#desktop"]').addEventListener('click',()=>{
+  document.getElementById('desktop').open=true;
+});
+revealDesktopHelp();
